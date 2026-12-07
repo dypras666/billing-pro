@@ -1,0 +1,47 @@
+:root {
+  --navy: #0e1330;
+  --ink: #1b1f33;
+  --muted: #5d6278;
+  --gold: #b8892b;
+  --line: #e4e1d8;
+  --paper: #faf8f3;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+header { background: var(--navy); color: #fff; }
+.bar {
+  max-width: 720px; margin: 0 auto; padding: 18px 24px;
+  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+}
+.bar img { width: 40px; height: 40px; border-radius: 9px; }
+.brand { font: 600 20px/1 Georgia, "Times New Roman", serif; color: #fff; text-decoration: none; margin-right: auto; }
+nav a { color: #d9d3c2; text-decoration: none; font-size: 15px; margin-left: 18px; }
+nav a:first-child { margin-left: 0; }
+nav a[aria-current="page"] { color: #e7c16a; }
+nav a:hover { color: #fff; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 24px 72px; }
+h1 { font: 600 34px/1.2 Georgia, "Times New Roman", serif; margin: 0 0 6px; }
+h2 { font: 600 21px/1.3 Georgia, "Times New Roman", serif; margin: 40px 0 8px; padding-top: 22px; border-top: 1px solid var(--line); }
+h3 { font-size: 17px; margin: 22px 0 4px; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+a { color: #7a5a14; }
+.date { color: var(--muted); font-size: 15px; margin-bottom: 26px; }
+.lead { font-size: 19px; }
+.box { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 6px; padding: 16px 20px; margin: 22px 0; }
+.box p:last-child { margin-bottom: 0; }
+.cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 26px; }
+.cards a { display: block; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; text-decoration: none; color: var(--ink); }
+.cards a:hover { border-color: var(--gold); }
+.cards strong { display: block; font: 600 19px/1.3 Georgia, serif; margin-bottom: 4px; }
+.cards span { color: var(--muted); font-size: 15px; }
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+footer div { max-width: 720px; margin: 0 auto; padding: 20px 24px 40px; }
+@media (max-width: 480px) { h1 { font-size: 28px; } main { padding-top: 28px; } }
